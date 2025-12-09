@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>APP Offline — Investigación Completa</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+  <h1>APP recuperacion</h1>
+</header>
+
+<main>
+
+  <!-- ============= REGISTRO ============= -->
+  <section id="registerScreen" class="card">
+    <h2>Registrar usuario</h2>
+    <form id="registerForm">
+      <label>Nuevo usuario</label>
+      <input id="regUser" type="text" required>
+
+      <label>Nueva contraseña</label>
+      <input id="regPass" type="password" required>
+
+      <button type="submit">Registrar</button>
+    </form>
+    <p id="regMsg"></p>
+  </section>
+
+  <!-- ============= LOGIN ============= -->
+  <section id="loginScreen" class="card">
+    <h2>Iniciar sesión</h2>
+    <form id="loginForm">
+      <label>Usuario</label>
+      <input id="logUser" type="text" required>
+
+      <label>Contraseña</label>
+      <input id="logPass" type="password" required>
+
+      <button type="submit">Entrar</button>
+    </form>
+    <p id="loginMsg"></p>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- ============= CONTENIDO PRINCIPAL COMPLETO ============= -->
+  <!-- ========================================================= -->
+
+  <section id="appScreen" class="hidden">
+
+    <h2>Información</h2>
+    <p id="welcome"></p>
+
+    <button id="logoutBtn" class="card">Cerrar sesión</button>
+
+    <!-- NAV -->
+    <nav class="card">
+      <a href="#a">SO</a>
+      <a href="#b">Apps</a>
+      <a href="#c">Hardware</a>
+      <a href="#d">Lenguajes</a>
+      <a href="#e">Entornos</a>
+      <a href="#f">UI</a>
+      <a href="#g">Guías</a>
+      <a href="#h">Arquitecturas</a>
+      <a href="#i">Versiones</a>
+      <a href="#j">Datos</a>
+
+      <!-- NUEVO BOTÓN “INICIO” (todas tus nuevas secciones) -->
+      <a href="#inicio">Inicio</a>
+    </nav>
+
+    <!-- A -->
+    <section id="a" class="card">
+      <h2>a. Sistemas operativos móviles y sus arquitecturas</h2>
+
+      <h3>1. Android</h3>
+      <p>Basado en Linux, desarrollado por Google. Su arquitectura tiene:</p>
+      <ul>
+        <li><strong>Kernel Linux:</strong> control de procesos, drivers, seguridad SELinux.</li>
+        <li><strong>HAL:</strong> puente entre hardware y software.</li>
+        <li><strong>ART:</strong> compilación AOT y JIT.</li>
+        <li><strong>Libraries:</strong> OpenGL, SQLite, WebKit, SSL.</li>
+        <li><strong>Framework:</strong> Activities, Services, Content Providers.</li>
+      </ul>
+
+      <h3>2. iOS</h3>
+      <ul>
+        <li>Core OS</li>
+        <li>Core Services</li>
+        <li>Media</li>
+        <li>Cocoa Touch</li>
+      </ul>
+
+      <h3>3. HarmonyOS</h3>
+      <ul>
+        <li>Microkernel distribuido</li>
+        <li>Interconexión multi-dispositivo</li>
+      </ul>
+
+      <h3>4. KaiOS</h3>
+      <p>Basado en Firefox OS para teléfonos básicos.</p>
+
+      <h3>5. Características comunes</h3>
+      <ul>
+        <li>Gestión de energía</li>
+        <li>Seguridad por permisos</li>
+        <li>Sandbox</li>
+        <li>Multitarea</li>
+      </ul>
+    </section>
+
+    <!-- B -->
+    <section id="b" class="card">
+      <h2>b. Aplicaciones nativas y multiplataforma</h2>
+
+      <h3>Apps nativas</h3>
+      <ul>
+        <li>Android → Kotlin / Java / Android Studio</li>
+        <li>iOS → Swift / Objective-C / Xcode</li>
+        <li>Máximo rendimiento y acceso al hardware</li>
+      </ul>
+
+      <h3>Apps multiplataforma</h3>
+      <ul>
+        <li>Flutter (Dart)</li>
+        <li>React Native (JavaScript)</li>
+        <li>Ionic / Capacitor (HTML, CSS, JS)</li>
+        <li>Unity (Juegos)</li>
+      </ul>
+
+      <h3>Comparación</h3>
+      <ul>
+        <li>Nativas: rápidas</li>
+        <li>Multiplataforma: código único</li>
+      </ul>
+    </section>
+    <!-- C -->
+    <section id="c" class="card">
+      <h2>c. Hardware de dispositivos móviles</h2>
+
+      <h3>CPU</h3>
+      <p>ARM big.LITTLE de alto rendimiento y eficiencia.</p>
+
+      <h3>GPU</h3>
+      <ul>
+        <li>Adreno</li>
+        <li>Mali</li>
+        <li>Apple GPU</li>
+      </ul>
+
+      <h3>Memoria RAM</h3>
+      <p>LPDDR4, LPDDR4X, LPDDR5.</p>
+
+      <h3>Almacenamiento</h3>
+      <p>UFS 2.2, 3.1, 4.0.</p>
+
+      <h3>Sensores</h3>
+      <ul>
+        <li>Acelerómetro</li>
+        <li>Giroscopio</li>
+        <li>GPS</li>
+        <li>Proximidad</li>
+        <li>Biométricos</li>
+      </ul>
+
+      <h3>Conectividad</h3>
+      <ul>
+        <li>5G</li>
+        <li>WiFi 6 y 7</li>
+        <li>Bluetooth 5.3</li>
+      </ul>
+    </section>
+
+    <!-- D -->
+    <section id="d" class="card">
+      <h2>d. Lenguajes de programación de aplicaciones móviles</h2>
+
+      <h3>Kotlin</h3>
+      <p>Lenguaje oficial de Android, seguro y moderno.</p>
+
+      <h3>Swift</h3>
+      <p>Lenguaje para iOS rápido y limpio.</p>
+
+      <h3>Dart</h3>
+      <p>Para Flutter y aplicaciones UI ricas.</p>
+
+      <h3>JavaScript / TypeScript</h3>
+      <p>Usados en React Native e Ionic.</p>
+
+      <h3>C / C++</h3>
+      <p>Nativo para juegos y librerías de alto rendimiento.</p>
+    </section>
+
+    <!-- E -->
+    <section id="e" class="card">
+      <h2>e. Entornos y herramientas de desarrollo nativo</h2>
+
+      <h3>Android Studio</h3>
+      <ul>
+        <li>Emuladores</li>
+        <li>ADB</li>
+        <li>Profilers</li>
+        <li>Gradle</li>
+      </ul>
+
+      <h3>Xcode</h3>
+      <ul>
+        <li>Simuladores</li>
+        <li>Interface Builder</li>
+        <li>Instruments</li>
+      </ul>
+
+      <h3>Extras</h3>
+      <ul>
+        <li>VS Code</li>
+        <li>Firebase</li>
+        <li>Fastlane</li>
+      </ul>
+    </section>
+
+    <!-- F -->
+    <section id="f" class="card">
+      <h2>f. Diseño de interfaces de usuario utilizando controles</h2>
+
+      <h3>Controles básicos</h3>
+      <ul>
+        <li>Botones</li>
+        <li>Inputs</li>
+        <li>Sliders</li>
+        <li>Switches</li>
+        <li>Barras de progreso</li>
+      </ul>
+
+      <h3>Avanzados</h3>
+      <ul>
+        <li>RecyclerView</li>
+        <li>Cards</li>
+        <li>Snackbars</li>
+        <li>Modales</li>
+      </ul>
+
+      <h3>Principios</h3>
+      <ul>
+        <li>Accesibilidad</li>
+        <li>Navegación clara</li>
+        <li>Gestos</li>
+      </ul>
+    </section>
+
+    <!-- G -->
+    <section id="g" class="card">
+      <h2>g. Guías de estilo o bibliotecas de componentes visuales</h2>
+
+      <h3>Material Design</h3>
+      <p>Estándar de Google para Android.</p>
+
+      <h3>Human Interface Guidelines</h3>
+      <p>Guía de Apple para iOS.</p>
+
+      <h3>Bibliotecas</h3>
+      <ul>
+        <li>Material UI</li>
+        <li>Cupertino UI</li>
+        <li>React Native Paper</li>
+      </ul>
+    </section>
+
+    <!-- H -->
+    <section id="h" class="card">
+      <h2>h. Arquitecturas y patrones de diseño</h2>
+
+      <h3>Patrones básicos</h3>
+      <ul>
+        <li>MVC</li>
+        <li>MVP</li>
+        <li>MVVM</li>
+      </ul>
+
+      <h3>Arquitecturas modernas</h3>
+      <ul>
+        <li>Clean Architecture</li>
+        <li>Hexagonal</li>
+        <li>DDD</li>
+      </ul>
+
+      <h3>Avanzados</h3>
+      <ul>
+        <li>Inyección de dependencias</li>
+        <li>Repositorios</li>
+        <li>Observers</li>
+        <li>Programación reactiva</li>
+      </ul>
+    </section>
+
+    <!-- I -->
+    <section id="i" class="card">
+      <h2>i. Herramientas de control de versiones</h2>
+
+      <h3>Git</h3>
+      <p>Herramienta más usada del mundo.</p>
+
+      <h3>Plataformas</h3>
+      <ul>
+        <li>GitHub</li>
+        <li>GitLab</li>
+        <li>Bitbucket</li>
+      </ul>
+
+      <h3>Conceptos</h3>
+      <ul>
+        <li>Commits</li>
+        <li>Ramas</li>
+        <li>Merge</li>
+        <li>Pull Requests</li>
+      </ul>
+    </section>
+
+    <!-- J -->
+    <section id="j" class="card">
+      <h2>j. Persistencia y acceso a datos</h2>
+
+      <h3>Almacenamiento simple</h3>
+      <ul>
+        <li>SharedPreferences</li>
+        <li>UserDefaults</li>
+      </ul>
+
+      <h3>Bases de datos</h3>
+      <ul>
+        <li>SQLite</li>
+        <li>Room</li>
+        <li>Core Data</li>
+      </ul>
+
+      <h3>Seguridad</h3>
+      <ul>
+        <li>Keychain</li>
+        <li>Keystore</li>
+      </ul>
+
+      <h3>Datos Remotos</h3>
+      <ul>
+        <li>APIs REST</li>
+        <li>GraphQL</li>
+        <li>WebSockets</li>
+      </ul>
+    </section>
+    <!-- ======================================================= -->
+    <!-- ===============  NUEVA SECCIÓN “INICIO”  ============== -->
+    <!-- ======================================================= -->
+
+    <section id="inicio" class="card">
+      <h2>Inicio</h2>
+
+      <!-- TODO lo que pegaste va aquí SIN CAMBIOS -->
+
+      <section class="tema">
+        <h3>Gestión de sensores en móviles</h3>
+        <p>En los dispositivos móviles existen sensores como GPS, acelerómetro,
+          giroscopio y proximidad. Se usan para obtener información del entorno
+          del usuario y reaccionar en la app.</p>
+        <ul>
+          <li>Habilitación: pedir permiso al usuario para usar el sensor.</li>
+          <li>Obtención: leer los datos con APIs del sistema o plugins.</li>
+          <li>Procesamiento: usar los datos para funciones como mapas o conteo de pasos.</li>
+        </ul>
+        <p>Más info: 
+          <a href="https://developer.android.com/guide/topics/sensors" target="_blank">
+            Documentación Android sobre sensores
+          </a>
+        </p>
+        <img src="Ejemplo de sensores en móvil.png" alt="Ejemplo de sensores en móvil">
+      </section>
+
+      <section class="tema">
+        <h3>Servicios y notificaciones en apps</h3>
+        <p>Las apps móviles pueden ejecutar tareas en segundo plano mediante
+          servicios, por ejemplo para sincronizar datos o recibir mensajes.</p>
+        <ul>
+          <li>Servicios en segundo plano: código que corre aunque la app no esté abierta.</li>
+          <li>Notificaciones push: mensajes que llegan desde un servidor al dispositivo.</li>
+        </ul>
+        <p>Más info:
+          <a href="https://firebase.google.com/docs/cloud-messaging" target="_blank">
+            Firebase Cloud Messaging
+          </a>
+          <img src="notificaciones en movil.webp" alt="Ejemplo de notificaciones en movil">
+        </p>
+      </section>
+
+      <section class="tema">
+        <h3>Librerías y toolkits para desarrollo móvil</h3>
+        <p>Las librerías y toolkits son conjuntos de herramientas que facilitan
+          construir aplicaciones móviles reutilizando HTML, CSS y JavaScript o
+          lenguajes similares. Permiten acceder a funciones del dispositivo y
+          crean interfaces más rápidas de desarrollar.</p>
+        <ul>
+          <li><strong>Apache Cordova / Capacitor:</strong> empaquetan una web en una
+              app móvil nativa y ofrecen plugins para cámara, GPS, sensores,
+              notificaciones, etc.</li>
+          <li><strong>Ionic Framework:</strong> proporciona componentes de interfaz
+              con estilo móvil (botones, listas, menús) y se integra con Cordova
+              o Capacitor.</li>
+          <li><strong>React Native / Flutter:</strong> frameworks muy usados para
+              crear apps nativas multiplataforma desde una base de código única.</li>
+        </ul>
+        <p>Más información:
+          <a href="https://cordova.apache.org/" target="_blank">Apache Cordova</a> |
+          <a href="https://ionicframework.com/" target="_blank">Ionic</a>
+        </p>
+        <img src="Ejemplos de librerías y toolkits móviles.webp" alt="Ejemplos de librerías y toolkits móviles">
+      </section>
+
+      <section class="tema">
+        <h3>Depuración y seguridad en el desarrollo de apps</h3>
+        <p>La depuración consiste en detectar y corregir errores en el código.
+          Para ello se usan herramientas como la consola, los registros de
+          eventos y los depuradores del navegador o del IDE.</p>
+        <ul>
+          <li><strong>Consola del navegador:</strong> muestra errores de JavaScript
+              y permite escribir comandos para probar funciones.</li>
+          <li><strong>Registros (logs):</strong> mensajes con de>console.log()</code>
+              que ayudan a entender qué está pasando en la app.</li>
+          <li><strong>Breakpoints:</strong> puntos donde se detiene la ejecución
+              para inspeccionar variables paso a paso.</li>
+        </ul>
+        <p>En seguridad se cuidan los permisos, la protección de datos y la
+          autenticación:</p>
+        <ul>
+          <li>No guardar contraseñas en texto plano; usar hashes o servicios de
+              autenticación seguros.</li>
+          <li>Usar conexiones cifradas (HTTPS) para hablar con servidores.</li>
+          <li>Revisar qué permisos pide la app (ubicación, cámara, micrófono) y
+              explicarle al usuario para qué se usan.</li>
+        </ul>
+        <p>Más información:
+          <a href="https://developer.mozilla.org/es/docs/Web/API/console" target="_blank">
+            Uso de la consola
+          </a>
+        </p>
+        <img src="Ejemplo de consola y depuración.webp" alt="Ejemplo de consola y depuración">
+      </section>
+
+      <section class="tema">
+        <h3>Herramientas de empaquetado y despliegue</h3>
+        <p>El empaquetado transforma el código fuente de la aplicación en un
+          archivo instalable que el usuario puede descargar, como un APK o un
+          Android App Bundle en Android.</p>
+        <ul>
+          <li><strong>Android Studio:</strong> IDE oficial para crear y compilar
+              proyectos Android, firmar el APK y generar versiones de producción.</li>
+          <li><strong>Cordova / Capacitor CLI:</strong> comandos que crean el
+              proyecto nativo a partir de una web y lo preparan para compilar.</li>
+          <li><strong>Herramientas de automatización (CI/CD):</strong> como Jenkins,
+              GitHub Actions o similares, que automatizan la construcción y firma
+              de las apps.</li>
+        </ul>
+        <p>El despliegue incluye firmar la app, elegir el número de versión y
+          publicar el archivo en la plataforma de distribución o enviarlo a los
+          probadores internos.</p>
+        <p>Más información:
+          <a href="https://developer.android.com/studio/publish" target="_blank">
+            Publicar apps Android con Android Studio
+          </a>
+        </p>
+        <img src="Proceso de empaquetado y despliegue.webp" alt="Proceso de empaquetado y despliegue">
+      </section>
+
+      <section class="tema">
+        <h3>Plataformas y canales de distribución</h3>
+        <p>Una vez empaquetada, la app debe distribuirse a los usuarios. Existen
+          plataformas públicas y canales de distribución privados o internos.</p>
+        <ul>
+          <li><strong>Google Play Store:</strong> tienda oficial de Android, requiere
+              cuenta de desarrollador y seguir las políticas de contenido de Google.</li>
+          <li><strong>Apple App Store:</strong> tienda oficial de iOS, con un proceso
+              de revisión más estricto y requisitos técnicos específicos.</li>
+          <li><strong>Distribución interna:</strong> se hace dentro de una empresa,
+              usando sistemas MDM o enlaces privados solo para empleados.</li>
+          <li><strong>Canales de pruebas (beta):</strong> herramientas como Firebase
+              App Distribution o TestFlight permiten enviar versiones a testers
+              antes de publicar la app final.</li>
+        </ul>
+        <p>Más información:
+          <a href="https://play.google.com/console" target="_blank">Google Play Console</a> |
+          <a href="https://developer.apple.com/app-store" target="_blank">App Store para desarrolladores</a>
+        </p>
+        <img src="Plataformas de distribución de apps móviles.webp" alt="Plataformas de distribución de apps móviles">
+      </section>
+
+      <section class="tema">
+        <h3>Control de versiones</h3>
+        <p>Para llevar el control de versiones del proyecto podemos usar Git.
+          Permite guardar el historial de cambios, crear ramas para nuevas
+          funciones y volver a versiones anteriores si hay errores.</p>
+        <p>Más info:
+          <a href="https://git-scm.com/doc" target="_blank">Documentación oficial de Git</a>
+        </p>
+      </section>
+
+      ss
+
+      <section class="tema">
+        <h3>Referencias</h3>
+        <p>Links donde se sacaron las funtes y ver mas información....</p>
+        <ul>
+          <li><strong>Sensores y APIs móviles:</strong>
+            <a href="https://developer.android.com/guide/topics/sensors" target="_blank">
+              Guía de sensores en Android
+            </a>
+          </li>
+          <li><strong>Librerías y toolkits:</strong>
+            <a href="https://cordova.apache.org/" target="_blank">Apache Cordova</a>,
+            <a href="https://ionicframework.com/" target="_blank">Ionic Framework</a>
+          </li>
+          <li><strong>Depuración y seguridad:</strong>
+            <a href="https://developer.mozilla.org/es/docs/Web/API/console" target="_blank">
+              Consola del navegador
+            </a>
+          </li>
+          <li><strong>Empaquetado y despliegue:</strong>
+            <a href="https://developer.android.com/studio/publish" target="_blank">
+              Publicar apps Android
+            </a>
+          </li>
+          <li><strong>Distribución de apps:</strong>
+            <a href="https://play.google.com/console" target="_blank">Google Play Console</a>,
+            <a href="https://developer.apple.com/app-store" target="_blank">App Store para desarrolladores</a>
+          </li>
+        </ul>
+      </section>
+
+    </section> <!-- FIN de INICIO -->
+
+  </section> <!-- FIN DE appScreen -->
+
+</main>
+
+<script src="app.js"></script>
+
+</body>
+</html>
